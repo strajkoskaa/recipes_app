@@ -14,11 +14,11 @@ Flutter апликација за прегледување рецепти со �
     <th align="center">Детален приказ</th>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/categories.jpg" width="160" alt="Листа на категории"></td>
-    <td align="center"><img src="screenshots/category_search.jpg" width="160" alt="Пребарување категории"></td>
-    <td align="center"><img src="screenshots/meals.jpg" width="160" alt="Јадења по категорија"></td>
-    <td align="center"><img src="screenshots/meal_search.jpg" width="160" alt="Пребарување јадења"></td>
-    <td align="center"><img src="screenshots/detail.jpg" width="160" alt="Детален приказ на рецепт"></td>
+    <td width="20%" align="center"><img src="screenshots/categories.jpg" width="135" alt="Листа на категории"></td>
+    <td width="20%" align="center"><img src="screenshots/category_search.jpg" width="135" alt="Пребарување категории"></td>
+    <td width="20%" align="center"><img src="screenshots/meals.jpg" width="135" alt="Јадења по категорија"></td>
+    <td width="20%" align="center"><img src="screenshots/meal_search.jpg" width="135" alt="Пребарување јадења"></td>
+    <td width="20%" align="center"><img src="screenshots/detail.jpg" width="135" alt="Детален приказ на рецепт"></td>
   </tr>
 </table>
 
